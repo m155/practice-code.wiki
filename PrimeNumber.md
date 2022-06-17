@@ -1,6 +1,8 @@
 
 class PrimeNumber {
+
     public static void main(String[] args) {
+
         //System.out.println(pn.isPrime(10));
         PrimeNumber pn = new PrimeNumber();
         int range = 100;
